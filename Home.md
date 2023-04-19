@@ -1,8 +1,5 @@
 ## CADERNO DE PYTHON
 
-
-![](file:///C:/Users/GABRIELHENRIQUEDESEN/Downloads/palm-tree-animate.svg)
-
 ***
 
 ## NOVO TEC 19/04/23
