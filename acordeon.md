@@ -1,0 +1,1 @@
+## ajuda por favor
