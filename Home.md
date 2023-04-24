@@ -11,3 +11,6 @@ PARA MOSTRAR UMA INFORMAÇÃO NA TELA É UTILIZADO O CÓDIGO `print("")`
 Exemplo:
 * `print("MuyGay")`
 
+***
+## NOVO TEC 24/04/23
+
