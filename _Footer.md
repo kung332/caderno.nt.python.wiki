@@ -1,1 +1,0 @@
-## PEDIDO DE AJUDA
